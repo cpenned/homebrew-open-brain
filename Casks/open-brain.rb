@@ -1,6 +1,6 @@
 cask "open-brain" do
-  version "2026.12.01.1417"
-  sha256 "97e53ec1f1c4e67b364e801f89f1e0dcebf4af63c0efd39a4cd6a9d69f01fec5"
+  version "2026.12.01.1536"
+  sha256 "c8b9d6791bb82894c4a6f59683c8ca4e8252a07bc83684e19ecbbb0187d429e1"
 
   url "https://github.com/cpenned/homebrew-open-brain/releases/download/v#{version}/Open-Brain-#{version}.zip"
   name "Open Brain"
